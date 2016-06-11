@@ -2,7 +2,8 @@ Name
        results_system.pl
 
 Description
-       The script is part of the Results System and is designed to be called from a browser. It is most commonly be called using GET parameters.
+       The script is part of the Results System and is designed to be called from a browser. It is most 
+       commonly be called using GET parameters.
 
        Examples:
 
@@ -14,7 +15,8 @@ Description
 
        ·    system
 
-            The results system which is to be called. The system can support several independent systems within the same directory structure and using the same code base. eg HCL for Hampshire
+            The results system which is to be called. The system can support several independent systems 
+            within the same directory structure and using the same code base. eg HCL for Hampshire
             Cricket League and SEHCA for South East Hampshire Cricket Association.
 
             This parameter is mandatory.
